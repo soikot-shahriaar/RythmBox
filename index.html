@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RythmBox Festival 2025</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">June 15-17, 2025 • Los Angeles, CA</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#tickets" class="btn btn-tickets">Tickets</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <a class="navbar-brand" href="#">
+                    <svg class="logo" viewBox="0 0 200 60" width="200" height="60" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logoGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#EC4899;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="logoGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#EC4899;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#10B981;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Background -->
+                        <rect width="200" height="60" fill="#4C1D95" rx="8"/>
+                        
+                        <!-- Music Note 1 -->
+                        <path d="M25 15 L25 45 L27 45 L27 17 L35 17 L35 15 Z" fill="url(#logoGrad1)"/>
+                        <circle cx="37" cy="15" r="4" fill="url(#logoGrad1)"/>
+                        <circle cx="37" cy="35" r="3" fill="url(#logoGrad1)"/>
+                        <path d="M35 35 L35 45 L37 45" stroke="url(#logoGrad1)" stroke-width="2" fill="none"/>
+                        
+                        <!-- Music Note 2 -->
+                        <path d="M45 20 L45 50 L47 50 L47 22 L55 22 L55 20 Z" fill="url(#logoGrad1)"/>
+                        <circle cx="57" cy="20" r="4" fill="url(#logoGrad1)"/>
+                        <circle cx="57" cy="40" r="3" fill="url(#logoGrad1)"/>
+                        <path d="M55 40 L55 50 L57 50" stroke="url(#logoGrad1)" stroke-width="2" fill="none"/>
+                        
+                        <!-- RythmBox Text -->
+                        <text x="75" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="900" fill="url(#logoGrad2)">Rythm</text>
+                        <text x="75" y="45" font-family="Arial, sans-serif" font-size="18" font-weight="900" fill="url(#logoGrad2)">Box</text>
+                        
+                        <!-- Decorative Elements -->
+                        <circle cx="170" cy="15" r="2" fill="url(#logoGrad1)" opacity="0.7"/>
+                        <circle cx="175" cy="25" r="1.5" fill="url(#logoGrad1)" opacity="0.5"/>
+                        <circle cx="180" cy="35" r="2" fill="url(#logoGrad1)" opacity="0.7"/>
+                        <circle cx="185" cy="45" r="1.5" fill="url(#logoGrad1)" opacity="0.5"/>
+                    </svg>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#lineup">Lineup</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#info">Info</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#tickets">Tickets</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experience">Experience</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-video">
+            <video autoplay muted loop>
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h1 class="hero-title">RythmBox</h1>
+                        <h2 class="hero-subtitle">Music Festival 2025</h2>
+                        <p class="hero-description">Three days of incredible music, art, and community. Join us for an unforgettable experience.</p>
+                        <a href="#tickets" class="btn btn-hero">Get Tickets</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lineup Section -->
+    <section id="lineup" class="lineup-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Lineup</h2>
+                    <p class="section-subtitle">Discover amazing artists across multiple stages</p>
+                </div>
+            </div>
+            
+            <!-- Filters -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="filter-container">
+                        <div class="filter-group">
+                            <label>Day:</label>
+                            <select id="dayFilter" class="form-select">
+                                <option value="all">All Days</option>
+                                <option value="friday">Friday</option>
+                                <option value="saturday">Saturday</option>
+                                <option value="sunday">Sunday</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Genre:</label>
+                            <select id="genreFilter" class="form-select">
+                                <option value="all">All Genres</option>
+                                <option value="electronic">Electronic</option>
+                                <option value="rock">Rock</option>
+                                <option value="hip-hop">Hip-Hop</option>
+                                <option value="indie">Indie</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist Grid -->
+            <div class="row" id="artistGrid">
+                <!-- Artists will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- The Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">The Experience</h2>
+                    <p class="section-subtitle">More than just music - discover what makes RythmBox special</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Gourmet Food</h3>
+                        <p>Experience culinary delights from local food trucks and renowned chefs. From vegan options to gourmet burgers, we've got your taste buds covered.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Art Installations</h3>
+                        <p>Immerse yourself in stunning visual art installations and interactive exhibits created by talented local and international artists.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3>Activities</h3>
+                        <p>Join workshops, dance classes, yoga sessions, and other exciting activities throughout the festival grounds.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ticket Tiers Section -->
+    <section id="tickets" class="tickets-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Ticket Tiers</h2>
+                    <p class="section-subtitle">Choose your perfect festival experience</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ticket-card">
+                        <div class="ticket-header">
+                            <h3>General Admission</h3>
+                            <div class="ticket-price">$199</div>
+                        </div>
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> 3-day festival access</li>
+                            <li><i class="fas fa-check"></i> Access to all stages</li>
+                            <li><i class="fas fa-check"></i> Food & drink vendors</li>
+                            <li><i class="fas fa-check"></i> Art installations</li>
+                        </ul>
+                        <a href="#" class="btn btn-ticket">Buy Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ticket-card vip">
+                        <div class="ticket-badge">Most Popular</div>
+                        <div class="ticket-header">
+                            <h3>VIP</h3>
+                            <div class="ticket-price">$399</div>
+                        </div>
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> Everything in GA</li>
+                            <li><i class="fas fa-check"></i> VIP viewing areas</li>
+                            <li><i class="fas fa-check"></i> Complimentary drinks</li>
+                            <li><i class="fas fa-check"></i> Meet & greet opportunities</li>
+                            <li><i class="fas fa-check"></i> Exclusive merchandise</li>
+                        </ul>
+                        <a href="#" class="btn btn-ticket">Buy Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ticket-card sold-out">
+                        <div class="ticket-badge">Sold Out</div>
+                        <div class="ticket-header">
+                            <h3>Platinum</h3>
+                            <div class="ticket-price">$699</div>
+                        </div>
+                        <ul class="ticket-features">
+                            <li><i class="fas fa-check"></i> Everything in VIP</li>
+                            <li><i class="fas fa-check"></i> Backstage access</li>
+                            <li><i class="fas fa-check"></i> Artist meet & greets</li>
+                            <li><i class="fas fa-check"></i> Premium dining</li>
+                            <li><i class="fas fa-check"></i> Transportation</li>
+                        </ul>
+                        <a href="#" class="btn btn-ticket disabled">Sold Out</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="info" class="faq-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    What is the age requirement?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    RythmBox is an all-ages event. Children under 12 get in free with a paying adult. Valid ID required for alcohol purchases.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    What items are allowed/prohibited?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Allowed: Small bags, empty water bottles, cameras, blankets. Prohibited: Alcohol, drugs, weapons, glass containers, large bags, professional cameras.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Is parking available?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! We have multiple parking lots available for $20/day. We also encourage carpooling and offer shuttle services from nearby hotels.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    What happens if it rains?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    RythmBox is a rain or shine event! We have covered areas and will continue the festival unless there are severe weather conditions that pose safety risks.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h3>Our Sponsors</h3>
+                    <div class="sponsor-logos">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=150&h=80&fit=crop&crop=center" alt="Music Sponsor">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=150&h=80&fit=crop&crop=center" alt="Tech Sponsor">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=150&h=80&fit=crop&crop=center" alt="Food Sponsor">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=150&h=80&fit=crop&crop=center" alt="Beverage Sponsor">
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>&copy; 2025 RythmBox. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

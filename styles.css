@@ -1,0 +1,718 @@
+/* RythmBox Festival Styles */
+:root {
+    --primary-purple: #4C1D95;
+    --neon-green: #10B981;
+    --neon-pink: #EC4899;
+    --white: #FFFFFF;
+    --black: #000000;
+    --dark-gray: #1F2937;
+    --light-gray: #6B7280;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--primary-purple);
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Top Bar */
+.top-bar {
+    background: linear-gradient(90deg, var(--primary-purple) 0%, var(--neon-pink) 100%);
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    position: relative;
+    z-index: 1000;
+}
+
+.top-bar-text {
+    color: var(--white);
+}
+
+.btn-tickets {
+    background: var(--neon-green);
+    color: var(--white);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+.btn-tickets:hover {
+    background: #059669;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+    color: var(--white);
+}
+
+/* Header */
+.header {
+    background: rgba(76, 29, 149, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    border-bottom: 2px solid var(--neon-green);
+}
+
+.navbar-brand .logo {
+    height: 50px;
+    width: auto;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand .logo:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+.navbar-nav .nav-link {
+    color: var(--white) !important;
+    font-weight: 600;
+    margin: 0 15px;
+    padding: 10px 0 !important;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--neon-green) !important;
+}
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--neon-green);
+    transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+
+.navbar-toggler {
+    border: none;
+    color: var(--white);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+}
+
+.hero-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(76, 29, 149, 0.8) 0%, rgba(236, 72, 153, 0.6) 100%);
+    z-index: -1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 5rem;
+    font-weight: 900;
+    margin-bottom: 0;
+    background: linear-gradient(45deg, var(--neon-green), var(--neon-pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 30px rgba(16, 185, 129, 0.5);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+.hero-subtitle {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--white);
+}
+
+.hero-description {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.btn-hero {
+    background: linear-gradient(45deg, var(--neon-green), var(--neon-pink));
+    color: var(--white);
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-hero:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(16, 185, 129, 0.4);
+    color: var(--white);
+}
+
+.btn-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.btn-hero:hover::before {
+    left: 100%;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 20px rgba(16, 185, 129, 0.5);
+    }
+    to {
+        text-shadow: 0 0 30px rgba(16, 185, 129, 0.8), 0 0 40px rgba(236, 72, 153, 0.3);
+    }
+}
+
+/* Section Styling */
+.section-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    background: linear-gradient(45deg, var(--neon-green), var(--neon-pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.section-subtitle {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-bottom: 40px;
+}
+
+/* Lineup Section */
+.lineup-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--primary-purple) 0%, #5B21B6 100%);
+}
+
+.filter-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-group label {
+    font-weight: 600;
+    color: var(--neon-green);
+}
+
+.form-select {
+    background: var(--dark-gray);
+    border: 2px solid var(--neon-green);
+    color: var(--white);
+    border-radius: 25px;
+    padding: 10px 20px;
+    min-width: 150px;
+}
+
+.form-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba(16, 185, 129, 0.25);
+    border-color: var(--neon-green);
+}
+
+.artist-card {
+    background: rgba(31, 41, 55, 0.8);
+    border: 2px solid transparent;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+}
+
+.artist-card:hover {
+    border-color: var(--neon-green);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+}
+
+.artist-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--neon-green), var(--neon-pink));
+}
+
+.artist-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background: linear-gradient(45deg, var(--neon-green), var(--neon-pink));
+    background-size: 200% 200%;
+    animation: gradientShift 3s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.artist-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: var(--white);
+}
+
+.artist-day {
+    color: var(--neon-green);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.artist-genre {
+    color: var(--neon-pink);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* Experience Section */
+.experience-section {
+    padding: 100px 0;
+    background: linear-gradient(45deg, #5B21B6 0%, var(--primary-purple) 100%);
+}
+
+.experience-card {
+    background: rgba(31, 41, 55, 0.8);
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    border: 2px solid transparent;
+}
+
+.experience-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--neon-pink);
+    box-shadow: 0 15px 40px rgba(236, 72, 153, 0.3);
+}
+
+.experience-icon {
+    font-size: 3rem;
+    color: var(--neon-green);
+    margin-bottom: 20px;
+}
+
+.experience-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--white);
+}
+
+.experience-card p {
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* Tickets Section */
+.tickets-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--primary-purple) 0%, #5B21B6 100%);
+}
+
+.ticket-card {
+    background: rgba(31, 41, 55, 0.9);
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    height: 100%;
+    position: relative;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    border: 2px solid transparent;
+}
+
+.ticket-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(16, 185, 129, 0.3);
+}
+
+.ticket-card.vip {
+    border-color: var(--neon-green);
+    transform: scale(1.05);
+}
+
+.ticket-card.vip:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+.ticket-card.sold-out {
+    opacity: 0.6;
+    border-color: var(--light-gray);
+}
+
+.ticket-badge {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--neon-green);
+    color: var(--white);
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.ticket-card.sold-out .ticket-badge {
+    background: var(--light-gray);
+}
+
+.ticket-header h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--white);
+}
+
+.ticket-price {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--neon-green);
+    margin-bottom: 30px;
+}
+
+.ticket-features {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.ticket-features li {
+    padding: 8px 0;
+    color: var(--white);
+    opacity: 0.9;
+}
+
+.ticket-features i {
+    color: var(--neon-green);
+    margin-right: 10px;
+}
+
+.btn-ticket {
+    background: var(--neon-green);
+    color: var(--white);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    width: 100%;
+    display: block;
+}
+
+.btn-ticket:hover {
+    background: #059669;
+    transform: translateY(-2px);
+    color: var(--white);
+}
+
+.btn-ticket.disabled {
+    background: var(--light-gray);
+    cursor: not-allowed;
+}
+
+.btn-ticket.disabled:hover {
+    transform: none;
+    background: var(--light-gray);
+}
+
+/* FAQ Section */
+.faq-section {
+    padding: 100px 0;
+    background: linear-gradient(45deg, #5B21B6 0%, var(--primary-purple) 100%);
+}
+
+.accordion-item {
+    background: rgba(31, 41, 55, 0.8);
+    border: 2px solid var(--neon-green);
+    border-radius: 15px !important;
+    margin-bottom: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.accordion-button {
+    background: transparent;
+    color: var(--white);
+    font-weight: 600;
+    border: none;
+    padding: 20px;
+}
+
+.accordion-button:not(.collapsed) {
+    background: var(--neon-green);
+    color: var(--white);
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(16, 185, 129, 0.25);
+}
+
+.accordion-body {
+    background: rgba(31, 41, 55, 0.9);
+    color: var(--white);
+    padding: 20px;
+}
+
+/* Footer */
+.footer {
+    background: var(--dark-gray);
+    padding: 60px 0 20px;
+    border-top: 3px solid var(--neon-green);
+}
+
+.footer h3 {
+    color: var(--neon-green);
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.sponsor-logos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.sponsor-logos img {
+    height: 60px;
+    width: auto;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.sponsor-logos img:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: var(--neon-green);
+    color: var(--white);
+    text-align: center;
+    line-height: 50px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background: var(--neon-pink);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(236, 72, 153, 0.4);
+    color: var(--white);
+}
+
+/* Bottom Bar */
+.bottom-bar {
+    background: var(--black);
+    padding: 15px 0;
+    text-align: center;
+    border-top: 2px solid var(--neon-pink);
+}
+
+.bottom-bar p {
+    margin: 0;
+    color: var(--light-gray);
+    font-size: 0.9rem;
+}
+
+.bottom-bar a {
+    color: var(--neon-green);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.bottom-bar a:hover {
+    color: var(--neon-pink);
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .filter-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .ticket-card.vip {
+        transform: none;
+    }
+    
+    .ticket-card.vip:hover {
+        transform: translateY(-10px);
+    }
+    
+    .sponsor-logos {
+        gap: 15px;
+    }
+    
+    .sponsor-logos img {
+        height: 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .btn-hero {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    
+    .ticket-price {
+        font-size: 2.5rem;
+    }
+}
+
+/* Animation Classes */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--primary-purple);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--neon-green);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-pink);
+}
